@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# scan output and client data: never commit these
+*_shots/
+*.xlsx
+*.csv
+ips.txt
+targets*.txt
+web_scan_results*

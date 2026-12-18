@@ -1,0 +1,5 @@
+requests>=2.31
+openpyxl>=3.1
+# optional, only for the -s / --screenshots option
+playwright>=1.40
+pillow>=10.0

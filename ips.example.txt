@@ -1,0 +1,4 @@
+# One target per line: IP, hostname or CIDR. Lines starting with # are ignored.
+192.0.2.10
+192.0.2.0/28
+test.example.com
